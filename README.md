@@ -1,5 +1,11 @@
 # Field Kit — Aviary
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-field-kit — Aviary — rank a bird call against eight bundled sketches and keep a lifelist with the time, the place and the clip. No microphone, and it says what it is not." width="100%">
+</p>
+<!-- visual:end -->
+
 Rank a bird call against bundled sketches and keep a lifelist with the time, the place and the clip.
 **Offline, with no microphone — and it says what it is not.**
 
