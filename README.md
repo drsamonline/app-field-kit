@@ -70,6 +70,12 @@ node tests/ui-tests.js        # the page in jsdom — 16 assertions
 node tests/page-smoke.js      # every local src/href resolves, nothing off-origin
 ```
 
+`node test-node.js` runs all 5 suites in one go and prints the total, which is the number this section states:
+
+```
+67 passed, 0 failed
+```
+
 Mutation-tested six ways on 26/11/2026, all red: the threshold disabled (crash), confidence ignoring the
 distance (8 failures), the lifelist dropping the place (2), a non-bird tallied as a species (crash), a
 broken lifelist starting empty (3), and any species confirmable (crash).
